@@ -1,10 +1,9 @@
-# halfgeek
+# JackReed
 
-HalfGeek 的纯 HTML 个人主页，用于日常静态网站部署测试。
+JackReed 的纯 HTML 个人主页，用于日常静态网站部署测试。
 
-- YouTube：https://www.youtube.com/@HalfGeek
-- GitHub Pages：https://ottazv.github.io/halfgeek/
-- 入口：`index.html`，无需安装依赖或构建。
+
+- 无需安装依赖或构建。
 
 ## 发布
 
